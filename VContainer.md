@@ -12,3 +12,6 @@
 - объекты класса bulder.RegisterInstance(someInstance). VContainer просто прокидывает эту объект куда надо, но создает ее и не удалят. На деле очень похоже на builder.Register<SomeInstanceClassName>(LifeTime.Singelton)
 - Unity Monobehaviour builder.RegisterComponent(MonobehaviourClass). То же самое что и выше, только для монобехов
 - C# Классы с проброшенными функциями событий из Unity (Update, Start...) builder.RegisterEntryPoint<ClassName>(Lifetime.*). То же самое что обычный Register но позволяет запускать Update, FixedUpdate и тд в обынчных C# классах (sic!)
+
+
+После моего небольшого введения рекомендую просмотреть [документацию](https://vcontainer.hadashikick.jp/), слава богу она не большая и понятная. Рекомендую просмотреть только статью /Getting Start/Hello World и разделы /Resolving с /Regestering, остальное - по желанию
